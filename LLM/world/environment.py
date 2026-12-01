@@ -72,11 +72,11 @@ def _use_item(state: WorldState, item_id: str, target_id: str | None) -> StepRes
 
     fx, fy = state.agent_forward_cell()
     target = state.entity_at(fx, fy)
-    if target_id:
-        target = state.entities.get(target_id) or target
-
     if not target:
         return StepResult(False, "There is nothing in front of you to use that on.")
+
+    if target_id and target_id != target.id:
+        return StepResult(False, f"'{target_id}' is not directly in front of you.")
 
     if item.usable_on and item.usable_on != target.id:
         return StepResult(False, f"The {item.name} does not work on the {target.name}.")
@@ -87,7 +87,7 @@ def _use_item(state: WorldState, item_id: str, target_id: str | None) -> StepRes
         target.name = "open door"
         target.description = "The door hangs open."
         state.agent.inventory = [i for i in state.agent.inventory if i.id != item.id]
-        return StepResult(True, f"You unlock the {target.name} with the {item.name}.")
+        return StepResult(True, f"You unlock the door with the {item.name}.")
 
     return StepResult(False, f"Using {item.name} on {target.name} has no effect.")
 

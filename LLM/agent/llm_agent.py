@@ -54,7 +54,7 @@ def create_llm_agent(
         import anthropic
 
         client = anthropic.Anthropic(api_key=os.getenv("ANTHROPIC_API_KEY"))
-        model = model or os.getenv("LLM_MODEL", "claude-3-5-haiku-latest")
+        model = model or os.getenv("LLM_MODEL", "claude-haiku-4-5-20251001")
 
         def decide(system_prompt: str, user_prompt: str) -> str:
             response = client.messages.create(

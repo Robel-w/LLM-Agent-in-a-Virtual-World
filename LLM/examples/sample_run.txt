@@ -17,7 +17,7 @@ Step 13 | turn left         | You turn left; now facing north.
 Step 14 | move              | You move forward to (5, 3).
 Step 15 | turn right        | You turn right; now facing east.
 Step 16 | move              | You move forward to (6, 3).
-Step 17 | use golden_key    | You unlock the exit door with the golden key.
+Step 17 | use golden_key    | You unlock the door with the golden key.
 Step 18 | move              | You move forward to (7, 3).
 Step 19 | move              | You step through the exit. The mission is complete!
 

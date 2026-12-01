@@ -17,7 +17,7 @@ def action_schema_prompt() -> str:
   "action": "move" | "turn" | "pick_up" | "use" | "examine" | "read" | "wait",
   "direction": "left" | "right",        // required for turn
   "item_id": "golden_key",               // required for use
-  "target_id": "exit_door"               // optional for use (defaults to entity in front)
+  "target_id": "exit_door"               // optional for use; must be the entity in front
 }
 
 Rules:

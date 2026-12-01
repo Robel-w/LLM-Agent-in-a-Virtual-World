@@ -118,6 +118,10 @@ def build_escape_room() -> WorldState:
         cells[y][4] = CellKind.WALL
     cells[4][4] = CellKind.FLOOR  # gap
 
+    # Wall off the exit area so the door is the only way in
+    for y in range(1, height - 1):
+        cells[y][7] = CellKind.WALL
+
     cells[3][7] = CellKind.DOOR
     cells[3][8] = CellKind.EXIT
 

@@ -1727,7 +1727,7 @@
         "target_id": "exit_door"
       },
       "raw_response": "{\"thought\": \"Executing planned step 17/19 toward the exit.\", \"action\": \"use\", \"item_id\": \"golden_key\", \"target_id\": \"exit_door\"}",
-      "result": "You unlock the open door with the golden key.",
+      "result": "You unlock the door with the golden key.",
       "success": true,
       "goal_complete": false
     },
@@ -1786,7 +1786,7 @@
             "locked": false
           }
         ],
-        "last_feedback": "You unlock the open door with the golden key.",
+        "last_feedback": "You unlock the door with the golden key.",
         "available_actions": [
           {
             "action": "move",
@@ -1864,12 +1864,12 @@
           {
             "x": 7,
             "y": 2,
-            "kind": "floor"
+            "kind": "wall"
           },
           {
             "x": 7,
             "y": 4,
-            "kind": "floor"
+            "kind": "wall"
           }
         ],
         "nearby_entities": [
